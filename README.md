@@ -1,6 +1,5 @@
-# one-cloud
-final year project one cloud
- 🧰 Requirements
+
+## 🧰 Requirements
 
 - Node.js >= 8.10
 - Yarn >= 0.25 or NPM >= 5.2
@@ -29,5 +28,4 @@ final year project one cloud
 1. `cd` to the root app directory
 2. Run `yarn build:tailwind`
 3. Then run `yarn build`
-
 
